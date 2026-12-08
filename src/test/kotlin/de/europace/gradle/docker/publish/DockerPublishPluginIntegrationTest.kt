@@ -11,7 +11,8 @@ import org.gradle.testkit.runner.UnexpectedBuildFailure
 
 const val PLUGIN_ID = "de.europace.docker-publish"
 
-class DockerPublishPluginIntegrationTest : DescribeSpec({
+class DockerPublishPluginIntegrationTest :
+  DescribeSpec({
 
   val testProjectDir = tempdir()
 
@@ -164,5 +165,3 @@ class DockerPublishPluginIntegrationTest : DescribeSpec({
     exception.message shouldContain "BUILD FAILED"
   }
 })
-
-
