@@ -67,8 +67,12 @@ class DockerPublishPlugin : Plugin<Project> {
     }
   }
 
-  private fun dockerImageId(project: Project, extension: DockerPublishExtension) = project.providers.zip(
-      getOrganisation(project, extension), getImageNameWithTag(project, extension)) { organisation, imageNameWithTag -> "$organisation/$imageNameWithTag" }
+  private fun dockerImageId(project: Project, extension: DockerPublishExtension) = project.providers.zip(getOrganisation(project, extension), getImageNameWithTag(project, extension)) {
+    organisation,
+    imageNameWithTag
+    ->
+    "$organisation/$imageNameWithTag"
+  }
 
   private fun getOrganisation(project: Project, extension: DockerPublishExtension) = project.provider {
     if (!extension.organisation.isPresent) {
@@ -77,6 +81,7 @@ class DockerPublishPlugin : Plugin<Project> {
     extension.organisation.get()
   }
 
-  private fun getImageNameWithTag(project: Project, extension: DockerPublishExtension) = project.providers.zip(
-      extension.imageName, extension.imageTag) { imageName, imageTag -> "$imageName:$imageTag" }
+  private fun getImageNameWithTag(project: Project, extension: DockerPublishExtension) = project.providers.zip(extension.imageName, extension.imageTag) { imageName, imageTag ->
+    "$imageName:$imageTag"
+  }
 }
