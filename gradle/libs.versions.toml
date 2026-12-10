@@ -8,7 +8,7 @@ mockk = "1.14.13"
 okio = "3.18.2"
 
 [libraries]
-gradleDocker = { module = "de.gesellix:gradle-docker-plugin", version = "2.0.202607271700" }
+gradleDocker = { module = "de.gesellix:gradle-docker-plugin", version = "2.0.202612062100" }
 junixsocketNativeCommon = { module = "com.kohlschutter.junixsocket:junixsocket-native-common", version = "2.11.1" }
 kotest = { module = "io.kotest:kotest-assertions-core-jvm", version.ref = "kotest" }
 kotestEngine = { module = "io.kotest:kotest-framework-engine-jvm", version.ref = "kotest" }
