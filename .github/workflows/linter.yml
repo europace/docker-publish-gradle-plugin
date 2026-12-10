@@ -17,3 +17,4 @@ jobs:
           github_token: ${{ secrets.github_token }}
           level: warning
           reporter: github-pr-review
+          ktlint_version: 1.8.0 # 2.0.0+ requires Java 17, the action ships Java 11, see https://github.com/ScaCap/action-ktlint/issues/67
